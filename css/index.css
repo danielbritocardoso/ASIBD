@@ -1,0 +1,143 @@
+/* Secao Hero */
+.hero {
+    display: flex; /* texto e imagem lod a lod*/
+    justify-content: space-between;
+    padding: 80px 6%;   /*espaco interno cima/baixo e nos lados*/
+    max-width: 1300px;  /*Largura maxima*/
+    margin: 0 auto;
+}
+
+.hero-content {
+    flex: 1; /*ocuoa o espaco livre disponivel*/
+    max-width: 550px;   /*limitacao de largura de bloco de texto*/
+}
+
+.hero-content h1 {
+    font-size: 2.2rem;
+    font-weight: 700;
+    line-height: 1.25;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    font-size: 0.92rem;
+    color: #f8fafc;
+    text-align: justify;
+    margin-bottom: 30px;
+}
+
+/* Botoes*/
+.btn-primary {
+    display: inline-block; /*fica em linha ma texto e te aceita padding e tamanho*/
+    background-color: #38bdf8;
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 700;
+    padding: 12px 35px;
+    border-radius: 50px;
+    font-size: 0.9rem;
+}
+
+.btn-large {
+    padding: 16px 65px;
+    font-size: 1rem;
+}
+/*Imagem*/
+.hero-img-container {
+    max-width: 560px;
+    flex: 1;
+    position: relative;
+}
+
+.hero-img-container img {
+    width: 100%;
+    height: auto;
+    display: block;
+    position: relative;
+    box-shadow: 0 10px 10px #06b6d4;
+    margin-left: 15%;
+}
+
+/*Seccao vantagens*/
+.advantages  {
+    padding: 70px 6%;
+    text-align: center;
+    max-width: 1200px; /*largura*/
+    margin: 0 auto;
+}
+
+.advantages h2 {
+    font-size: 1.8rem;
+    font-weight: 800;
+    letter-spacing: 0.5px;
+    margin-bottom: 10px;
+}
+
+.advantages .subtitle { /* elemento com class dentro de advantages*/
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: #ffffff;
+    margin-bottom: 50px;
+}
+
+.cards-container {
+    display: flex; 
+    justify-content: center; /*centra cartoes na horizontal*/
+    gap: 35px; /*espaco entre cartoes*/
+    flex-wrap: wrap; /* permite que os elementos passem para outra linha quando nao existir espaco sufiicente*/
+}
+
+.card {
+    background-color: #161b22;
+    border-radius: 30px;
+    padding: 35px 28px 45px; /*35 px ne cima 28 ne lado 45 ne baixo*/
+    width: 300px;
+    text-align: left;
+    position: relative; /*permite posicionar elementos filhos em relacao ao cartao*/
+}
+
+.card-number {
+    width: 42px;
+    height: 42px;
+    border: 2px solid #38bdf8;
+    border-radius: 50%;
+    color: #38bdf8;
+    display: flex; /*centra numero dentro de circulo*/
+    align-items: center;    /*centra ne vertical*/
+    justify-content: center; /*centra ne horizontal*/
+    font-size: 1.2rem;  
+    font-weight: 700;
+    margin-bottom: 20px;
+    margin-left: auto;  /*empurra o circulo para direita do cartao*/
+}
+
+.card h3 {
+    font-size: 1.15rem;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.card p {
+    font-size: 0.88rem;
+    color: #f8fafc;
+    text-align: justify;
+    line-height: 1.5; /*espaco entre linhas*/
+}
+
+/* CTA */
+.cta {
+    text-align: center; 
+    padding: 90px 6% 110px; /*90px em cima 6% lados 110 baixo*/
+}
+
+.cta h2 {
+    font-size: 2.8rem;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.cta p {
+    font-size: 1.5rem;
+    color: #f8fafc;
+    margin-bottom: 35px;
+}
